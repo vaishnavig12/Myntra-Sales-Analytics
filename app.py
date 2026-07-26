@@ -166,7 +166,6 @@ with col3:
         st.plotly_chart(fig, use_container_width=True)
 
 st.markdown("---")
-st.caption(f"📊 Dashboard updated: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
 st.caption("🛍️ Myntra Analytics Dashboard | Made with ❤️ using Streamlit")
 """
 
